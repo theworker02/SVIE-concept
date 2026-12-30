@@ -2,7 +2,7 @@
 
 ## Classification
 
-This repository is **proprietary concept engineering**. It is not a consumer product and not a production vehicle ECU.
+This repository contains concept engineering material under the MIT License. It is not a consumer product and not a production vehicle ECU.
 
 ## Handling expectations
 

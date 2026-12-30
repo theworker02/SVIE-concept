@@ -21,7 +21,7 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img alt="Tests" src="https://img.shields.io/badge/pytest-golden%20vectors-3d9b6e?style=flat-square" />
   <img alt="TRL" src="https://img.shields.io/badge/TRL-3%20(in--repo)-7a8a9a?style=flat-square" />
-  <img alt="License" src="https://img.shields.io/badge/license-Proprietary-c45c4a?style=flat-square" />
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-c45c4a?style=flat-square" />
   <img alt="Status" src="https://img.shields.io/badge/status-acquisition%20ready-12151a?style=flat-square" />
 </p>
 
@@ -301,7 +301,7 @@ Semantic intent for this package:
 
 ## License & acquisition
 
-Proprietary — see [`LICENSE`](LICENSE). For OEM licensing or purchase process, start with [`Acquisition.md`](Acquisition.md).
+MIT — see [`LICENSE`](LICENSE). For OEM licensing or purchase process, start with [`Acquisition.md`](Acquisition.md).
 
 **SVIE** — independent advanced powertrain engineering research.
 
